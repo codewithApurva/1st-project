@@ -1,4 +1,4 @@
 # 1st-project
 first git repository
 <br>
-author : apurva raii
+author : apurva rai
